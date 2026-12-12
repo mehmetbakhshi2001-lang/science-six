@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071827"><title>آزمایشگاه مجازی علوم ششم | دبستان آرمان</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#071827;--panel:#102638;--panel2:#153247;--line:#29485d;--cyan:#51d8e8;--mint:#8be0b4;--gold:#ffd27a;--text:#eff8fc;--muted:#a9bfcc;--danger:#ff9b9b}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#17445a 0,transparent 42%),var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;min-height:100vh}.wrap{max-width:1450px;margin:auto;padding:22px}.top{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:18px}.brand{display:flex;align-items:center;gap:13px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(145deg,#65e1e9,#278aab);display:grid;place-items:center;color:#062333;font-size:25px;font-weight:900;box-shadow:0 8px 30px #1bb4c533}.eyebrow{font-size:12px;color:var(--cyan);font-weight:700;letter-spacing:.3px}.brand h1{font-size:clamp(19px,3vw,27px);margin:2px 0 0}.top-actions{display:flex;gap:9px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:#173449;color:var(--text);padding:10px 15px;border-radius:12px;font:600 13px Vazirmatn;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);border-color:var(--cyan)}.btn.primary{background:linear-gradient(110deg,#5ddde5,#76e2b2);color:#062333;border:0}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}.hero{display:flex;justify-content:space-between;gap:18px;align-items:end;margin:18px 0}.hero h2{font-size:clamp(21px,3vw,30px);margin:0 0 5px}.hero p{margin:0;color:var(--muted);font-size:14px}.status{border:1px solid #2a6470;background:#0e303d;color:#a6f1e8;padding:8px 12px;border-radius:999px;font-size:12px;white-space:nowrap}.layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px}.stage-card,.side-card{background:linear-gradient(160deg,#102638,#0c2030);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 18px 50px #0003}.stage-head{display:flex;justify-content:space-between;align-items:center;padding:13px 17px;border-bottom:1px solid var(--line);gap:10px}.stage-head strong{font-size:14px}.hint{font-size:12px;color:var(--muted)}#stage{height:min(67vh,650px);min-height:390px;position:relative;background:linear-gradient(#102d40,#071827)}canvas{display:block;width:100%;height:100%;outline:none}.overlay{position:absolute;inset:auto 14px 14px 14px;display:flex;justify-content:space-between;gap:10px;pointer-events:none}.tip{background:#071827d9;border:1px solid #31546a;border-radius:12px;padding:9px 12px;font-size:12px;color:#d4e8f0;backdrop-filter:blur(8px)}.side{display:flex;flex-direction:column;gap:14px}.side-card{padding:16px}.side-card h3{margin:0 0 10px;font-size:15px}.muted{color:var(--muted);font-size:12px;line-height:1.9}.tools{display:grid;grid-template-columns:1fr 1fr;gap:8px}.tool{padding:10px 8px;text-align:right;border-radius:12px;background:#132f43;border:1px solid #29485d;color:var(--text);cursor:pointer;font:600 12px Vazirmatn}.tool span{font-size:20px;display:block;margin-bottom:3px}.tool.active{border-color:var(--cyan);background:#164153;box-shadow:inset 0 0 0 1px #51d8e855}.experiment{width:100%;text-align:right;background:#132f43;border:1px solid #29485d;border-radius:12px;padding:11px 12px;color:var(--text);margin:6px 0;cursor:pointer;font:600 12px Vazirmatn}.experiment small{display:block;color:var(--muted);font-weight:400;margin-top:3px}.experiment.active{border-color:var(--mint);background:#143c3c}.info{background:#0b1e2c;border:1px solid #28485c;border-radius:13px;padding:12px;margin-top:10px;min-height:108px}.info h4{margin:0 0 5px;color:var(--cyan);font-size:14px}.info p{font-size:12px;color:#d0e0e8;line-height:1.9;margin:0}.meter{height:8px;background:#203d50;border-radius:9px;overflow:hidden;margin:9px 0}.meter i{height:100%;width:0;display:block;background:linear-gradient(90deg,var(--cyan),var(--mint));transition:width .3s}.footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 3px;color:var(--muted);font-size:11px}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#e5fff5;color:#092b2b;padding:10px 16px;border-radius:12px;font-size:13px;font-weight:700;opacity:0;transition:.25s;pointer-events:none;z-index:10}.toast.show{opacity:1;transform:translate(-50%,0)}.modal{position:fixed;inset:0;background:#020b12cc;display:none;place-items:center;padding:18px;z-index:20}.modal.open{display:grid}.modalbox{max-width:500px;width:100%;background:#102638;border:1px solid var(--line);border-radius:20px;padding:22px}.modalbox h3{margin-top:0}.modalbox p{color:#c6d9e3;line-height:2;font-size:13px}.close{float:left}.vr-note{font-size:11px;color:var(--gold);line-height:1.8;margin-top:10px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.side{display:grid;grid-template-columns:1fr 1fr}.side-card:last-child{grid-column:1/-1}#stage{height:55vh;min-height:350px}}@media(max-width:560px){.wrap{padding:12px}.side{display:flex}.hero{align-items:start;flex-direction:column}.status{white-space:normal}.stage-head{align-items:start;flex-direction:column}#stage{min-height:330px;height:48vh}.overlay{flex-direction:column;align-items:start}.footer{flex-direction:column}}
+
+/* ===== PREMIUM LIGHT LAB THEME ===== */
+:root{--bg:#edf3f8;--panel:#ffffff;--panel2:#f6f9fc;--line:#d8e3ed;--cyan:#087eaa;--mint:#159b78;--gold:#a96b08;--text:#172b3b;--muted:#607487;--danger:#c94c58}
+body{background:radial-gradient(ellipse at 85% -15%,#d4eafa 0,transparent 42%),linear-gradient(180deg,#f5f8fc,#eaf1f7);color:var(--text)}
+.wrap{max-width:1500px;padding:26px 24px}
+.top{padding:14px 18px;background:#ffffffd9;border:1px solid #dce6ef;border-radius:20px;box-shadow:0 10px 35px #28445b0d;backdrop-filter:blur(12px)}
+.logo{background:linear-gradient(145deg,#087eaa,#24a6a0);color:white;box-shadow:0 8px 22px #087eaa30}
+.eyebrow{color:#087eaa;letter-spacing:1px}
+.brand h1{color:#142d40;font-weight:900}
+.btn{background:#f4f8fb;color:#284257;border-color:#d6e2eb;box-shadow:0 2px 6px #19344a08}
+.btn:hover{border-color:#1685aa;background:#edf8fc}
+.btn.primary{background:linear-gradient(110deg,#087eaa,#159b87);color:white;box-shadow:0 7px 18px #087eaa2b}
+.hero{margin:24px 4px 18px;align-items:center}
+.hero h2{color:#17364c;font-weight:900;letter-spacing:-.4px}
+.hero p{color:#62798b}
+.status{background:#e5f6ef;border-color:#b9e4d1;color:#14724f;font-weight:700}
+.layout{grid-template-columns:minmax(0,1fr) 350px;gap:20px}
+.stage-card,.side-card{background:#fff;border:1px solid #dbe5ed;border-radius:22px;box-shadow:0 14px 40px #24445c12}
+.stage-head{background:linear-gradient(90deg,#f7fbfe,#edf5fa);border-bottom:1px solid #dce7ef;padding:16px 20px}
+.stage-head strong{color:#19394e;font-size:15px}
+.hint{color:#6b8192}
+#stage{background:linear-gradient(145deg,#e4eff6,#d5e5ef);}
+.overlay .tip{background:#ffffffeb;border:1px solid #cbdde9;color:#28485d;box-shadow:0 4px 14px #18394e12;backdrop-filter:blur(10px)}
+.side{gap:16px}
+.side-card{padding:19px}
+.side-card h3{color:#19394e;font-size:15px;font-weight:900;margin-bottom:14px}
+.muted{color:#647b8d}
+.tool{background:#f5f9fc;border:1px solid #dce7ef;color:#29485d;border-radius:14px;padding:12px;transition:.2s}
+.tool:hover{background:#edf7fb;border-color:#9fcbdc;transform:translateY(-2px)}
+.tool span{font-size:22px}
+.tool.active{border-color:#1688ad;background:#e8f6fb;color:#075d7b;box-shadow:inset 0 0 0 1px #1688ad20}
+.experiment{background:#f6f9fc;border:1px solid #dce7ef;color:#29485d;border-radius:13px;padding:12px 14px}
+.experiment:hover{border-color:#a6cbd9;background:#f0f8fb}
+.experiment small{color:#718697}
+.experiment.active{border-color:#35ad91;background:#eaf8f2;color:#17694f}
+.info{background:linear-gradient(145deg,#f4f9fc,#eef6f9);border:1px solid #d9e8ef;border-radius:15px;padding:14px}
+.info h4{color:#087eaa}
+.info p{color:#405c70;line-height:2}
+.meter{background:#e5edf3;height:9px}
+.meter i{background:linear-gradient(90deg,#0789b5,#22ae8a)}
+.footer{color:#718697;border-top:1px solid #dce6ee;margin-top:12px}
+.toast{background:#e4f7ef;color:#126447;box-shadow:0 8px 30px #153d3020}
+.modal{background:#142b3bbd;backdrop-filter:blur(7px)}
+.modalbox{background:#fff;border:1px solid #d9e5ed;box-shadow:0 24px 70px #07182735;color:#19394e}
+.modalbox p{color:#536b7d}
+.vr-note{color:#94630e}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.side{display:grid;grid-template-columns:1fr 1fr}.side-card:last-child{grid-column:1/-1}}
+@media(max-width:560px){.wrap{padding:10px}.top{padding:12px}.side{display:flex}.hero{margin:18px 2px}.side-card{padding:15px}}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="brand"><div class="logo">آ</div><div><div class="eyebrow">SCIENCE SIX · SMART LAB</div><h1>آزمایشگاه مجازی علوم ششم</h1></div></div><div class="top-actions"><button class="btn" id="resetBtn">بازنشانی محیط</button><button class="btn primary" id="vrBtn">🥽 ورود به واقعیت مجازی</button></div></header>
+<section class="hero"><div><h2>یاد بگیر، آزمایش کن، کشف کن!</h2><p>محیط تعاملی سه‌بعدی برای دانش‌آموزان کلاس ۶۰۳ · دبستان آرمان</p></div><div class="status" id="status">● محیط سه‌بعدی آماده است</div></section>
+<main class="layout"><section class="stage-card"><div class="stage-head"><strong>🧪 میز کار آزمایشگاه</strong><span class="hint">برای چرخاندن محیط، ماوس را بکشید · برای انتخاب ابزار کلیک کنید</span></div><div id="stage"><div class="overlay"><div class="tip">🖱️ چرخش: کشیدن ماوس | بزرگ‌نمایی: چرخ اسکرول</div><div class="tip" id="selectionTip">یک ابزار یا آزمایش را انتخاب کنید.</div></div></div></section>
+<aside class="side"><section class="side-card"><h3>🧰 ابزارهای آزمایشگاه</h3><div class="tools"><button class="tool" data-tool="magnet"><span>🧲</span>آهن‌ربا</button><button class="tool" data-tool="beaker"><span>🧪</span>بشر آزمایشگاهی</button><button class="tool" data-tool="microscope"><span>🔬</span>میکروسکوپ</button><button class="tool" data-tool="thermo"><span>🌡️</span>دماسنج</button><button class="tool" data-tool="scale"><span>⚖️</span>ترازو</button><button class="tool" data-tool="dropper"><span>💧</span>قطره‌چکان</button></div><div class="info" id="toolInfo"><h4>به آزمایشگاه خوش آمدی!</h4><p>یکی از ابزارها را انتخاب کن تا کاربرد علمی آن را بشناسی. سپس یک آزمایش را اجرا کن.</p></div></section>
+<section class="side-card"><h3>🧬 آزمایش‌های تعاملی</h3><button class="experiment active" data-exp="magnet">۱. نیروی مغناطیسی<small>بررسی جذب اجسام آهنی به وسیله آهن‌ربا</small></button><button class="experiment" data-exp="density">۲. چگالی و شناوری<small>مقایسه رفتار اجسام در آب</small></button><button class="experiment" data-exp="mix">۳. مخلوط و محلول<small>مشاهده حل شدن ماده در آب</small></button><div class="info" id="expInfo"><h4>نیروی مغناطیسی</h4><p>آهن‌ربا می‌تواند برخی مواد مانند آهن را جذب کند. دکمه اجرای آزمایش را بزن و نتیجه را در میز کار ببین.</p></div><button class="btn primary" id="runBtn" style="width:100%;margin-top:10px">▶ اجرای آزمایش</button></section>
+<section class="side-card"><h3>🏅 پیشرفت کاوشگر</h3><div style="display:flex;justify-content:space-between;font-size:12px"><span>آزمایش‌های انجام‌شده</span><strong id="doneCount">۰ از ۳</strong></div><div class="meter"><i id="progress"></i></div><div class="muted" id="achievement">اولین آزمایش خود را انجام بده تا نشان کاوشگر را دریافت کنی.</div></section></aside></main>
+<footer class="footer"><span>تهیه و تنظیم: آموزگار آقای شتابی · دبستان آرمان</span><span>نسخه آزمایشی سه‌بعدی · SCIENCE SIX SMART LAB</span><span>پیشرفت این دستگاه در مرورگر ذخیره می‌شود.</span></footer>
+</div><div class="toast" id="toast"></div><div class="modal" id="vrModal"><div class="modalbox"><button class="btn close" id="closeModal">بستن ✕</button><h3>🥽 حالت واقعیت مجازی</h3><p id="vrMessage">در حال بررسی پشتیبانی دستگاه…</p><div class="vr-note">برای VR واقعی به مرورگر سازگار با WebXR، دستگاه دارای قابلیت VR و هدست سازگار نیاز است. این صفحه از HTTPS اجرا می‌شود.</div></div></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+import {OrbitControls} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js';
+import {VRButton} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/webxr/VRButton.js';
+const stage=document.getElementById('stage'),statusEl=document.getElementById('status'),toastEl=document.getElementById('toast');
+let scene,camera,renderer,controls,raycaster,mouse,objects=[],selectedTool='magnet',selectedExp='magnet',done=new Set(),activeObjects=[];
+const saved=JSON.parse(localStorage.getItem('scienceSixVRProgress')||'[]');done=new Set(saved);
+const toolData={magnet:['آهن‌ربا','آهن‌ربا اطراف خود میدان مغناطیسی ایجاد می‌کند و می‌تواند موادی مانند آهن و فولاد را جذب کند. همه فلزها جذب آهن‌ربا نمی‌شوند.'],beaker:['بشر آزمایشگاهی','بشر برای نگهداری، مخلوط کردن و گرم کردن مایعات در آزمایشگاه به کار می‌رود. برای اندازه‌گیری بسیار دقیق حجم، ابزار مدرج مناسب‌تر است.'],microscope:['میکروسکوپ','میکروسکوپ با بزرگ‌نمایی تصویر، مشاهده ساختارهای بسیار ریز مانند سلول‌ها را ممکن می‌کند.'],thermo:['دماسنج','دماسنج برای اندازه‌گیری دما استفاده می‌شود. هنگام خواندن آن باید به واحد اندازه‌گیری و سطح مایع یا نمایشگر توجه کرد.'],scale:['ترازو','ترازو جرم اجسام را اندازه‌گیری می‌کند. جرم با وزن تفاوت دارد؛ وزن نیروی گرانش وارد بر جسم است.'],dropper:['قطره‌چکان','قطره‌چکان برای برداشتن و افزودن مقدار کمی مایع، قطره‌قطره، استفاده می‌شود.']};
+const expData={magnet:['نیروی مغناطیسی','آهن‌ربا را به قطعات نزدیک کن. گیره‌های آهنی جذب می‌شوند، اما قطعات چوبی و پلاستیکی جذب نمی‌شوند.'],density:['چگالی و شناوری','اگر چگالی متوسط جسم از آب کمتر باشد، معمولاً روی آب شناور می‌ماند؛ اگر بیشتر باشد، فرو می‌رود. شکل جسم و هوای محبوس نیز می‌تواند اثرگذار باشد.'],mix:['مخلوط و محلول','با افزودن نمک به آب و هم زدن، ذرات نمک در آب پخش می‌شوند و محلول یکنواختی تشکیل می‌شود.']};
+function mat(color,metalness=0,roughness=.55){return new THREE.MeshStandardMaterial({color,metalness,roughness})}
+function addMesh(geo,material,x,y,z,name,scale){const m=new THREE.Mesh(geo,material);m.position.set(x,y,z);m.name=name||'';if(scale)m.scale.set(...scale);scene.add(m);objects.push(m);return m}
+function label(text,x,y,z,color='#dffaff'){const c=document.createElement('canvas'),ctx=c.getContext('2d');c.width=512;c.height=100;ctx.fillStyle='rgba(5,20,30,.78)';ctx.roundRect(4,4,504,92,18);ctx.fill();ctx.font='bold 34px sans-serif';ctx.fillStyle=color;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(text,256,52);const tex=new THREE.CanvasTexture(c),sp=new THREE.Sprite(new THREE.SpriteMaterial({map:tex,transparent:true}));sp.position.set(x,y,z);sp.scale.set(2.2,.43,1);scene.add(sp)}
+function buildLab(){scene=new THREE.Scene();scene.background=new THREE.Color('#dceaf2');scene.fog=new THREE.Fog('#dceaf2',15,30);camera=new THREE.PerspectiveCamera(52,stage.clientWidth/stage.clientHeight,.1,100);camera.position.set(7,6,9);renderer=new THREE.WebGLRenderer({antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(stage.clientWidth,stage.clientHeight);renderer.xr.enabled=true;renderer.shadowMap.enabled=true;stage.prepend(renderer.domElement);controls=new OrbitControls(camera,renderer.domElement);controls.target.set(0,1,0);controls.enableDamping=true;controls.maxPolarAngle=Math.PI*.48;raycaster=new THREE.Raycaster();mouse=new THREE.Vector2();scene.add(new THREE.HemisphereLight(0xbdeeff,0x203040,2));const light=new THREE.DirectionalLight(0xffffff,2.4);light.position.set(5,9,5);light.castShadow=true;scene.add(light);
+addMesh(new THREE.PlaneGeometry(30,30),mat('#dce8ee'),0,-.08,0,'floor');const grid=new THREE.GridHelper(30,30,'#b4cbd8','#cbdbe4');grid.position.y=-.065;scene.add(grid);
+// workbench
+addMesh(new THREE.BoxGeometry(7,.25,3.8),mat('#704b35'),0,1,0,'bench');for(const x of [-3,3])for(const z of [-1.5,1.5])addMesh(new THREE.BoxGeometry(.18,1.05,.18),mat('#385365'),x,.48,z,'leg');
+// beaker
+const glass=new THREE.Mesh(new THREE.CylinderGeometry(.42,.34,.95,32,1,true),new THREE.MeshPhysicalMaterial({color:'#80ddeb',transparent:true,opacity:.3,roughness:.08,side:THREE.DoubleSide}));glass.position.set(-1.9,1.72,-.55);glass.name='بشر آزمایشگاهی';scene.add(glass);objects.push(glass);addMesh(new THREE.CylinderGeometry(.34,.34,.12,32),mat('#42c5d5'),-1.9,1.36,-.55,'مایع در بشر');
+// magnet and paper clips
+const magnet=addMesh(new THREE.BoxGeometry(1.05,.22,.35),mat('#e34e5b',.3),.25,1.62,-.55,'آهن‌ربا');magnet.rotation.z=.12;addMesh(new THREE.BoxGeometry(.42,.23,.38),mat('#3f8fd5'),-.08,1.62,-.55,'قطب آبی');
+for(let i=0;i<5;i++){const clip=addMesh(new THREE.TorusGeometry(.11,.025,8,18),mat('#c4d2d9',.8,.25),.9+i*.28,1.42,-.45+(i%2)*.22,'گیره آهنی');clip.rotation.x=Math.PI/2;activeObjects.push(clip)}
+// microscope stylized
+addMesh(new THREE.BoxGeometry(.65,.12,.55),mat('#8ba7b6'),1.95,1.35,-.65,'پایه میکروسکوپ');const arm=addMesh(new THREE.TorusGeometry(.38,.09,12,24,Math.PI*1.35),mat('#64c5d4'),1.95,1.8,-.65,'میکروسکوپ');arm.rotation.z=-.4;addMesh(new THREE.CylinderGeometry(.11,.13,.62,20),mat('#c3d6df'),2.15,2.05,-.65,'عدسی');
+// thermometer
+addMesh(new THREE.CylinderGeometry(.055,.055,.9,16),mat('#dce9ef'),-.1,1.78,1.05,'دماسنج');addMesh(new THREE.SphereGeometry(.11,16,12),mat('#ee6570'),-.1,1.3,1.05,'مخزن دماسنج');
+// scale
+addMesh(new THREE.BoxGeometry(.8,.14,.65),mat('#819eaa'),1.25,1.35,1.05,'ترازو');addMesh(new THREE.BoxGeometry(.48,.04,.32),mat('#54d9c4'),1.25,1.45,1.05,'صفحه ترازو');
+// dropper
+addMesh(new THREE.CylinderGeometry(.055,.055,.7,16),mat('#a8d7e8'),-2.85,1.72,1.05,'قطره‌چکان');addMesh(new THREE.ConeGeometry(.09,.18,16),mat('#50c7d7'),-2.85,1.27,1.05,'نوک قطره‌چکان');
+label('بشر آزمایشگاهی',-1.9,2.55,-.55);label('آهن‌ربا',.4,2.25,-.55);label('میکروسکوپ',2,2.55,-.65);label('دماسنج',-.1,2.45,1.05);label('ترازو',1.25,1.95,1.05);
+renderer.setAnimationLoop(()=>{controls.update();renderer.render(scene,camera)});renderer.domElement.addEventListener('pointerdown',onPick);window.addEventListener('resize',resize);
+}
+function resize(){if(!renderer)return;const w=stage.clientWidth,h=stage.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h)}
+function onPick(e){const r=renderer.domElement.getBoundingClientRect();mouse.x=((e.clientX-r.left)/r.width)*2-1;mouse.y=-((e.clientY-r.top)/r.height)*2+1;raycaster.setFromCamera(mouse,camera);const hits=raycaster.intersectObjects(objects,false);if(hits.length){const n=hits[0].object.name;if(n){document.getElementById('selectionTip').textContent='انتخاب شد: '+n;showToast(n+' انتخاب شد');}}}
+function showToast(t){toastEl.textContent=t;toastEl.classList.add('show');setTimeout(()=>toastEl.classList.remove('show'),2100)}
+function selectTool(id){selectedTool=id;document.querySelectorAll('.tool').forEach(b=>b.classList.toggle('active',b.dataset.tool===id));const d=toolData[id];document.getElementById('toolInfo').innerHTML=`<h4>${d[0]}</h4><p>${d[1]}</p>`;document.getElementById('selectionTip').textContent='ابزار انتخاب‌شده: '+d[0]}
+function selectExp(id){selectedExp=id;document.querySelectorAll('.experiment').forEach(b=>b.classList.toggle('active',b.dataset.exp===id));const d=expData[id];document.getElementById('expInfo').innerHTML=`<h4>${d[0]}</h4><p>${d[1]}</p>`}
+function runExperiment(){if(selectedExp==='magnet'){activeObjects.forEach((o,i)=>{o.position.x=.85+(i%3)*.18;o.position.y=1.78+Math.floor(i/3)*.12;o.position.z=-.55+(i%2)*.1});showToast('آفرین! گیره‌های آهنی جذب آهن‌ربا شدند.');document.getElementById('expInfo').innerHTML='<h4>نتیجه آزمایش: جذب مغناطیسی</h4><p>گیره‌های آهنی به آهن‌ربا نزدیک شدند. این مشاهده نشان می‌دهد نیروی مغناطیسی می‌تواند بدون تماس مستقیم اثر کند.</p>'}else if(selectedExp==='density'){const ball=addMesh(new THREE.SphereGeometry(.22,24,18),mat('#e9b75e',.1),-.8,1.95,.4,'جسم شناور');ball.userData.temp=true;showToast('جسم کم‌چگال روی سطح آب قرار گرفت.');document.getElementById('expInfo').innerHTML='<h4>نتیجه آزمایش: شناوری</h4><p>جسم نمونه روی سطح مایع قرار گرفت. شناوری به چگالی متوسط جسم و مایع بستگی دارد.</p>'}else{const liquid=scene.getObjectByName('مایع در بشر');liquid.material=mat('#63d7a7');showToast('محلول یکنواخت تشکیل شد.');document.getElementById('expInfo').innerHTML='<h4>نتیجه آزمایش: تشکیل محلول</h4><p>در مدل آموزشی، رنگ مایع تغییر کرد تا تشکیل محلول نمایش داده شود. در آزمایش واقعی، حل شدن نمک را با هم زدن مشاهده می‌کنیم.</p>'}done.add(selectedExp);localStorage.setItem('scienceSixVRProgress',JSON.stringify([...done]));updateProgress()}
+function updateProgress(){const n=done.size;document.getElementById('doneCount').textContent=['۰','۱','۲','۳'][n]+' از ۳';document.getElementById('progress').style.width=(n/3*100)+'%';document.getElementById('achievement').textContent=n===3?'🏆 نشان کاوشگر علوم را دریافت کردی! هر سه آزمایش را انجام دادی.':n?'آفرین! '+n+' آزمایش را کامل کردی. آزمایش‌های دیگر را هم انجام بده.':'اولین آزمایش خود را انجام بده تا نشان کاوشگر را دریافت کنی.'}
+function resetLab(){location.reload()}
+document.querySelectorAll('.tool').forEach(b=>b.addEventListener('click',()=>selectTool(b.dataset.tool)));document.querySelectorAll('.experiment').forEach(b=>b.addEventListener('click',()=>selectExp(b.dataset.exp)));document.getElementById('runBtn').addEventListener('click',runExperiment);document.getElementById('resetBtn').addEventListener('click',resetLab);
+const modal=document.getElementById('vrModal');document.getElementById('closeModal').onclick=()=>modal.classList.remove('open');document.getElementById('vrBtn').onclick=async()=>{modal.classList.add('open');const msg=document.getElementById('vrMessage');if(!navigator.xr){msg.textContent='این مرورگر رابط WebXR را ارائه نمی‌کند. محیط سه‌بعدی معمولی همچنان قابل استفاده است. برای VR از مرورگر و دستگاه سازگار استفاده کنید.';return}try{const ok=await navigator.xr.isSessionSupported('immersive-vr');if(ok){modal.classList.remove('open');renderer.xr.setReferenceSpaceType('local-floor');document.body.appendChild(VRButton.createButton(renderer));showToast('دکمه ورود به VR به صفحه اضافه شد.')}else msg.textContent='این دستگاه یا مرورگر از حالت immersive-vr پشتیبانی نمی‌کند. می‌توانید آزمایشگاه سه‌بعدی را با ماوس یا لمس استفاده کنید.'}catch(e){msg.textContent='امکان بررسی VR فراهم نشد؛ نسخه سه‌بعدی عادی فعال است.'}};
+try{buildLab();selectTool('magnet');updateProgress()}catch(e){statusEl.textContent='خطا در بارگذاری سه‌بعدی؛ اتصال اینترنت را بررسی کنید.';console.error(e)}
+</script></body></html>
